@@ -740,7 +740,7 @@
   {
     "productName": "Garlic Peeled 真空蒜肉 700G",
     "unitOfMeasure": "/PKT",
-    "salesPrice": "$2.90",
+    "salesPrice": "$3.00",
     "indent": false
   },
   {
@@ -1324,6 +1324,12 @@
     "unitOfMeasure": "/KG",
     "salesPrice": "$2.00",
     "indent": false
+  },
+  {
+    "productName": "MG Alfalfa Sprouts (AFF)",
+    "unitOfMeasure": "/PUN",
+    "salesPrice": "$3.00",
+    "indent": true
   },
   {
     "productName": "MG Affila / Pea Shoot / Tendrils Cress (TND)",
