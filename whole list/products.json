@@ -512,7 +512,7 @@
   {
     "productName": "Chye Sim Cameron 金马伦菜芯",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$2.80",
+    "salesPrice": "$3.50",
     "indent": false
   },
   {
@@ -740,7 +740,7 @@
   {
     "productName": "Garlic Peeled 真空蒜肉 700G",
     "unitOfMeasure": "/PKT",
-    "salesPrice": "$3.00",
+    "salesPrice": "$2.90",
     "indent": false
   },
   {
@@ -1326,12 +1326,6 @@
     "indent": false
   },
   {
-    "productName": "MG Alfalfa Sprouts (AFF)",
-    "unitOfMeasure": "/PUN",
-    "salesPrice": "$3.00",
-    "indent": true
-  },
-  {
     "productName": "MG Affila / Pea Shoot / Tendrils Cress (TND)",
     "unitOfMeasure": "/PUN",
     "salesPrice": "$3.00",
@@ -1442,7 +1436,7 @@
   {
     "productName": "Nai Bai 奶白",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$5.50",
+    "salesPrice": "$5.00",
     "indent": false
   },
   {
@@ -2144,7 +2138,7 @@
   {
     "productName": "Spinach Chinese 中国菠菜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$6.50",
+    "salesPrice": "$5.90",
     "indent": false
   },
   {
