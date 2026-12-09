@@ -98,13 +98,13 @@
   {
     "productName": "Asparagus Green 青芦笋",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$18.50",
+    "salesPrice": "$17.50",
     "indent": false
   },
   {
     "productName": "Asparagus Green 青芦笋 5KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$88.00",
+    "salesPrice": "$79.00",
     "indent": false
   },
   {
@@ -464,7 +464,7 @@
   {
     "productName": "Chili Padi Green Stemless 去头青米椒",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.50",
+    "salesPrice": "$8.00",
     "indent": false
   },
   {
@@ -476,7 +476,7 @@
   {
     "productName": "Chili Padi Red Stemless 去头红米椒",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.00",
+    "salesPrice": "$6.50",
     "indent": false
   },
   {
@@ -512,7 +512,7 @@
   {
     "productName": "Chye Sim Cameron 金马伦菜芯",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$2.80",
+    "salesPrice": "$3.50",
     "indent": false
   },
   {
@@ -740,7 +740,7 @@
   {
     "productName": "Garlic Peeled 真空蒜肉 700G",
     "unitOfMeasure": "/PKT",
-    "salesPrice": "$3.00",
+    "salesPrice": "$2.90",
     "indent": false
   },
   {
@@ -824,13 +824,7 @@
   {
     "productName": "Grapefruit 柚子",
     "unitOfMeasure": "/PCS",
-    "salesPrice": "$0.90",
-    "indent": false
-  },
-  {
-    "productName": "Grapefruit 柚子 15KG",
-    "unitOfMeasure": "/CTN",
-    "salesPrice": "$39.00",
+    "salesPrice": "$0.80",
     "indent": false
   },
   {
@@ -1040,13 +1034,13 @@
   {
     "productName": "Jiu Bai Chye 九白菜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$3.20",
+    "salesPrice": "$2.90",
     "indent": false
   },
   {
     "productName": "Jiu Bai Chye 九白菜 10KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$30.00",
+    "salesPrice": "$27.00",
     "indent": false
   },
   {
@@ -1304,7 +1298,7 @@
   {
     "productName": "Melon Hami China 中国哈密瓜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$2.80",
+    "salesPrice": "$2.60",
     "indent": false
   },
   {
@@ -1330,12 +1324,6 @@
     "unitOfMeasure": "/KG",
     "salesPrice": "$2.00",
     "indent": false
-  },
-  {
-    "productName": "MG Alfalfa Sprouts (AFF)",
-    "unitOfMeasure": "/PUN",
-    "salesPrice": "$3.00",
-    "indent": true
   },
   {
     "productName": "MG Affila / Pea Shoot / Tendrils Cress (TND)",
@@ -1368,39 +1356,15 @@
     "indent": false
   },
   {
-    "productName": "Mushroom Enoki China 中国金针菇 100G",
+    "productName": "Mushroom Enoki 金针菇 100G",
     "unitOfMeasure": "/PKT",
-    "salesPrice": "$0.40",
+    "salesPrice": "$0.35",
     "indent": false
   },
   {
-    "productName": "Mushroom Enoki China 中国金针菇 50PKT",
+    "productName": "Mushroom Enoki 金针菇 50PKT",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$16.00",
-    "indent": false
-  },
-  {
-    "productName": "Mushroom Enoki Thailand 泰国金针菇 100G",
-    "unitOfMeasure": "/PKT",
-    "salesPrice": "$0.40",
-    "indent": false
-  },
-  {
-    "productName": "Mushroom Enoki Thailand 泰国金针菇 150PKT",
-    "unitOfMeasure": "/CTN",
-    "salesPrice": "$56.00",
-    "indent": false
-  },
-  {
-    "productName": "Mushroom Black Fungus 黑木耳 200G",
-    "unitOfMeasure": "/TRAY",
-    "salesPrice": "$1.20",
-    "indent": false
-  },
-  {
-    "productName": "Mushroom Black Fungus 黑木耳 5KG",
-    "unitOfMeasure": "/CTN",
-    "salesPrice": "$27.00",
+    "salesPrice": "$14.00",
     "indent": false
   },
   {
@@ -1472,7 +1436,7 @@
   {
     "productName": "Nai Bai 奶白",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$5.50",
+    "salesPrice": "$5.00",
     "indent": false
   },
   {
@@ -1988,7 +1952,7 @@
   {
     "productName": "Potatoes White Washed Australia 澳洲白马铃薯",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$2.70",
+    "salesPrice": "$2.60",
     "indent": false
   },
   {
@@ -2174,7 +2138,7 @@
   {
     "productName": "Spinach Chinese 中国菠菜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$6.50",
+    "salesPrice": "$5.90",
     "indent": false
   },
   {
