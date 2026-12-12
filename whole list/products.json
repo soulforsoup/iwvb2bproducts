@@ -776,7 +776,7 @@
   {
     "productName": "Ginger Old 老姜 10KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$30.00",
+    "salesPrice": "$8.00",
     "indent": false
   },
   {
@@ -2310,9 +2310,15 @@
     "indent": false
   },
   {
-    "productName": "Tofu Egg Japanese 日本豆腐",
+    "productName": "Tofu Egg Japanese 日本豆腐 130G",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$0.35",
+    "indent": false
+  },
+  {
+    "productName": "Tofu Japanese Silken Fortune - Omega 3 DHA 奥米加3DHA日式豆腐",
+    "unitOfMeasure": "/BOX",
+    "salesPrice": "$0.90",
     "indent": false
   },
   {
