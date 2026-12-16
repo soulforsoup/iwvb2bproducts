@@ -776,7 +776,7 @@
   {
     "productName": "Ginger Old 老姜 10KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$33.00",
+    "salesPrice": "$30.00",
     "indent": false
   },
   {
@@ -986,7 +986,7 @@
   {
     "productName": "Herb Leaf Sweet Basil Thai 泰国九层塔",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.50",
+    "salesPrice": "$6.50",
     "indent": false
   },
   {
@@ -1022,7 +1022,7 @@
   {
     "productName": "Honeydew 甘露",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$2.40",
+    "salesPrice": "$1.80",
     "indent": false
   },
   {
@@ -1118,7 +1118,7 @@
   {
     "productName": "Leaf Curry 咖喱叶",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.50",
+    "salesPrice": "$6.50",
     "indent": false
   },
   {
@@ -1838,13 +1838,13 @@
   {
     "productName": "Persimmon 柿子",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$12.00",
+    "salesPrice": "$13.00",
     "indent": false
   },
   {
     "productName": "Persimmon 柿子 4KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$46.00",
+    "salesPrice": "$50.00",
     "indent": false
   },
   {
@@ -2310,15 +2310,9 @@
     "indent": false
   },
   {
-    "productName": "Tofu Egg Japanese 日本豆腐 130G",
+    "productName": "Tofu Egg Japanese 日本豆腐",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$0.35",
-    "indent": false
-  },
-  {
-    "productName": "Tofu Japanese Silken Fortune - Omega 3 DHA 奥米加3DHA日式豆腐",
-    "unitOfMeasure": "/BOX",
-    "salesPrice": "$0.90",
     "indent": false
   },
   {
@@ -2420,7 +2414,7 @@
   {
     "productName": "Xiao Bai Chye 小白菜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$3.80",
+    "salesPrice": "$3.50",
     "indent": false
   },
   {

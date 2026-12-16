@@ -206,7 +206,7 @@
   {
     "productName": "Cherries Rainer 雷尼尔樱桃",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$55.00",
+    "salesPrice": "$42.00",
     "indent": false
   },
   {
@@ -464,13 +464,13 @@
   {
     "productName": "Mango R2E2 蘋果芒果",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.50",
+    "salesPrice": "$6.90",
     "indent": false
   },
   {
     "productName": "Mango R2E2 蘋果芒果 7KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$49.00",
+    "salesPrice": "$46.00",
     "indent": false
   },
   {
@@ -606,6 +606,12 @@
     "indent": false
   },
   {
+    "productName": "Orange Sunkist 新奇士橙 (S) Size",
+    "unitOfMeasure": "/PCS",
+    "salesPrice": "$1.20",
+    "indent": false
+  },
+  {
     "productName": "Papaya Dole 多尔木瓜",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$3.20",
@@ -630,7 +636,7 @@
     "indent": false
   },
   {
-    "productName": "Passionfruit Golden 黄金百香果",
+    "productName": "Passionfruit Golden 黄金百香果 2KG",
     "unitOfMeasure": "/CTN",
     "salesPrice": "$40.00",
     "indent": false
@@ -890,25 +896,25 @@
   {
     "productName": "Strawberries Korean 优质韩国草莓 330G",
     "unitOfMeasure": "/BOX",
-    "salesPrice": "$11.00",
+    "salesPrice": "$10.80",
     "indent": false
   },
   {
     "productName": "Strawberries Korean 优质韩国草莓 330Gx4",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$42.00",
+    "salesPrice": "$40.00",
     "indent": false
   },
   {
     "productName": "Strawberries Korean 韩国草莓 250G",
     "unitOfMeasure": "/BOX",
-    "salesPrice": "$10.20",
+    "salesPrice": "$8.50",
     "indent": false
   },
   {
     "productName": "Strawberries Korean 韩国草莓 250Gx8",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$75.00",
+    "salesPrice": "$62.00",
     "indent": false
   },
   {
