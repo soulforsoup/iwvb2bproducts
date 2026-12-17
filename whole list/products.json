@@ -98,13 +98,13 @@
   {
     "productName": "Asparagus Green 青芦笋",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$18.50",
+    "salesPrice": "$18.90",
     "indent": false
   },
   {
     "productName": "Asparagus Green 青芦笋 5KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$88.00",
+    "salesPrice": "$90.00",
     "indent": false
   },
   {
@@ -440,7 +440,7 @@
   {
     "productName": "Cherries Rainer 雷尼尔樱桃",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$55.00",
+    "salesPrice": "$42.00",
     "indent": false
   },
   {
@@ -566,7 +566,7 @@
   {
     "productName": "Corn Sweet Yellow 黄玉米 2PCS",
     "unitOfMeasure": "/PKT",
-    "salesPrice": "$1.60",
+    "salesPrice": "$1.70",
     "indent": false
   },
   {
@@ -698,7 +698,7 @@
   {
     "productName": "Endive Curly 卷苦菊",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$5.50",
+    "salesPrice": "$5.90",
     "indent": false
   },
   {
@@ -776,7 +776,7 @@
   {
     "productName": "Ginger Old 老姜 10KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$30.00",
+    "salesPrice": "$33.00",
     "indent": false
   },
   {
@@ -986,7 +986,7 @@
   {
     "productName": "Herb Leaf Sweet Basil Thai 泰国九层塔",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$6.50",
+    "salesPrice": "$7.50",
     "indent": false
   },
   {
@@ -1022,7 +1022,7 @@
   {
     "productName": "Honeydew 甘露",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$1.80",
+    "salesPrice": "$2.40",
     "indent": false
   },
   {
@@ -1118,7 +1118,7 @@
   {
     "productName": "Leaf Curry 咖喱叶",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$6.50",
+    "salesPrice": "$7.50",
     "indent": false
   },
   {
@@ -1190,7 +1190,7 @@
   {
     "productName": "Lettuce Baby Romaine 罗门生菜仔",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$3.50",
+    "salesPrice": "$3.80",
     "indent": false
   },
   {
@@ -1262,13 +1262,13 @@
   {
     "productName": "Mango R2E2 蘋果芒果",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.50",
+    "salesPrice": "$6.90",
     "indent": false
   },
   {
     "productName": "Mango R2E2 蘋果芒果 7KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$49.00",
+    "salesPrice": "$46.00",
     "indent": false
   },
   {
@@ -1508,7 +1508,7 @@
   {
     "productName": "Onion Spring Thai 泰国青葱",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$7.20",
+    "salesPrice": "$6.00",
     "indent": false
   },
   {
@@ -1638,6 +1638,12 @@
     "indent": false
   },
   {
+    "productName": "Orange Sunkist 新奇士橙 (S) Size",
+    "unitOfMeasure": "/PCS",
+    "salesPrice": "$1.20",
+    "indent": false
+  },
+  {
     "productName": "Papaya Dole 多尔木瓜",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$3.20",
@@ -1662,7 +1668,7 @@
     "indent": false
   },
   {
-    "productName": "Passionfruit Golden 黄金百香果",
+    "productName": "Passionfruit Golden 黄金百香果 2KG",
     "unitOfMeasure": "/CTN",
     "salesPrice": "$40.00",
     "indent": false
@@ -1676,7 +1682,7 @@
   {
     "productName": "Pea Shoots 豆苗",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$6.20",
+    "salesPrice": "$6.00",
     "indent": false
   },
   {
@@ -1838,13 +1844,13 @@
   {
     "productName": "Persimmon 柿子",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$13.00",
+    "salesPrice": "$12.00",
     "indent": false
   },
   {
     "productName": "Persimmon 柿子 4KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$50.00",
+    "salesPrice": "$46.00",
     "indent": false
   },
   {
@@ -2000,7 +2006,7 @@
   {
     "productName": "Pumpkin Butternut 胡桃南瓜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$5.50",
+    "salesPrice": "$4.20",
     "indent": false
   },
   {
@@ -2214,7 +2220,7 @@
     "indent": false
   },
   {
-    "productName": "Strawberries Egypt/Ethopia 埃及埃塞草莓 250Gx10",
+    "productName": "Strawberries Egypt/Ethiopia 埃及埃塞草莓 250Gx10",
     "unitOfMeasure": "/CTN",
     "salesPrice": "$42.00",
     "indent": false
@@ -2222,25 +2228,25 @@
   {
     "productName": "Strawberries Korean 优质韩国草莓 330G",
     "unitOfMeasure": "/BOX",
-    "salesPrice": "$11.00",
+    "salesPrice": "$10.80",
     "indent": false
   },
   {
     "productName": "Strawberries Korean 优质韩国草莓 330Gx4",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$42.00",
+    "salesPrice": "$40.00",
     "indent": false
   },
   {
     "productName": "Strawberries Korean 韩国草莓 250G",
     "unitOfMeasure": "/BOX",
-    "salesPrice": "$10.20",
+    "salesPrice": "$8.50",
     "indent": false
   },
   {
     "productName": "Strawberries Korean 韩国草莓 250Gx8",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$75.00",
+    "salesPrice": "$62.00",
     "indent": false
   },
   {
@@ -2310,9 +2316,15 @@
     "indent": false
   },
   {
-    "productName": "Tofu Egg Japanese 日本豆腐",
+    "productName": "Tofu Egg Japanese 日本豆腐 130G",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$0.35",
+    "indent": false
+  },
+  {
+    "productName": "Tofu Japanese Silken Fortune - Omega 3 DHA 奥米加3DHA日式豆腐",
+    "unitOfMeasure": "/BOX",
+    "salesPrice": "$0.90",
     "indent": false
   },
   {
@@ -2348,25 +2360,25 @@
   {
     "productName": "Tomatoes Cherry Red 红樱桃番茄",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$4.50",
+    "salesPrice": "$3.90",
     "indent": false
   },
   {
     "productName": "Tomatoes Cherry Red 红樱桃番茄 10KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$42.00",
+    "salesPrice": "$36.00",
     "indent": false
   },
   {
     "productName": "Tomatoes Local 本地番茄",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$3.30",
+    "salesPrice": "$2.90",
     "indent": false
   },
   {
     "productName": "Tomatoes Local 本地番茄 10KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$31.00",
+    "salesPrice": "$27.00",
     "indent": false
   },
   {
@@ -2414,7 +2426,7 @@
   {
     "productName": "Xiao Bai Chye 小白菜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$3.50",
+    "salesPrice": "$3.80",
     "indent": false
   },
   {
