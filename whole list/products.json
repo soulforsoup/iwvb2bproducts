@@ -98,13 +98,13 @@
   {
     "productName": "Asparagus Green 青芦笋",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$18.90",
+    "salesPrice": "$21.00",
     "indent": false
   },
   {
     "productName": "Asparagus Green 青芦笋 5KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$90.00",
+    "salesPrice": "$101.00",
     "indent": false
   },
   {
@@ -440,7 +440,7 @@
   {
     "productName": "Cherries Rainer 雷尼尔樱桃",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$42.00",
+    "salesPrice": "$49.00",
     "indent": false
   },
   {
@@ -2414,7 +2414,7 @@
   {
     "productName": "Watermelon 西瓜",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$1.90",
+    "salesPrice": "$2.00",
     "indent": false
   },
   {
