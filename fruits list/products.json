@@ -180,6 +180,12 @@
     "indent": false
   },
   {
+    "productName": "Blackberries 覆盆子 125Gx12",
+    "unitOfMeasure": "/CTN",
+    "salesPrice": "$68.00",
+    "indent": false
+  },
+  {
     "productName": "Blueberries Jumbo Premium 优质蓝莓珍宝 200G",
     "unitOfMeasure": "/PUN",
     "salesPrice": "$6.20",
@@ -204,6 +210,12 @@
     "indent": false
   },
   {
+    "productName": "Blueberries Pink Cosmos 粉红宇宙蓝莓 125G",
+    "unitOfMeasure": "/PUN",
+    "salesPrice": "$15.50",
+    "indent": false
+  },
+  {
     "productName": "Cherries Rainer 雷尼尔樱桃",
     "unitOfMeasure": "/KG",
     "salesPrice": "$49.00",
@@ -213,6 +225,12 @@
     "productName": "Cherries Red 红樱桃",
     "unitOfMeasure": "/KG",
     "salesPrice": "$26.00",
+    "indent": false
+  },
+  {
+    "productName": "Cherries Red 红樱桃 5KG",
+    "unitOfMeasure": "/CTN",
+    "salesPrice": "$118.00",
     "indent": false
   },
   {
@@ -284,7 +302,7 @@
   {
     "productName": "Grapes Australian Black Seedless 澳洲无籽黑葡萄",
     "unitOfMeasure": "/KG",
-    "salesPrice": "$8.50",
+    "salesPrice": "$14.50",
     "indent": false
   },
   {
@@ -302,7 +320,7 @@
   {
     "productName": "Grapes Australian Green Seedless 澳洲无籽青葡萄 9KG",
     "unitOfMeasure": "/CTN",
-    "salesPrice": "$144.00",
+    "salesPrice": "$124.00",
     "indent": false
   },
   {
@@ -369,6 +387,12 @@
     "productName": "Guava Thai Seedless 泰国无核番石榴",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$1.30",
+    "indent": false
+  },
+  {
+    "productName": "Guava Thai Pink 粉红番石榴",
+    "unitOfMeasure": "/PCS",
+    "salesPrice": "$2.10",
     "indent": false
   },
   {
@@ -828,6 +852,12 @@
     "indent": false
   },
   {
+    "productName": "Pomegranate Egypt 埃及石榴 4KG",
+    "unitOfMeasure": "/CTN",
+    "salesPrice": "$18.00",
+    "indent": false
+  },
+  {
     "productName": "Pomelo 柚",
     "unitOfMeasure": "/PCS",
     "salesPrice": "$6.80",
@@ -938,7 +968,7 @@
   {
     "productName": "Strawberries 草莓 500G",
     "unitOfMeasure": "/BOX",
-    "salesPrice": "$9.00",
+    "salesPrice": "$8.80",
     "indent": false
   },
   {
